@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=Kiosk
+Exec=/bin/bash /usr/local/bin/kiosk.sh
